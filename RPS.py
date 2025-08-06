@@ -1,6 +1,5 @@
 import random  # Import the random module for computer's choice
 
-# s  # This line seems unnecessary, can be removed
 
 def get_choices():
     # Ask the player to enter their choice
@@ -23,7 +22,7 @@ def check_win(player, computer):
     if player == computer:
         return "it's a tie"  # Both chose the same
 
-    elif player == "rock": 
+    elif player == "rock":
         if computer == "scissors":
             return "Rock beats scissors, You win!"
         else:
@@ -35,7 +34,7 @@ def check_win(player, computer):
         else:
             return "Scissors beats paper, you lose!"
 
-    elif player == "scissors":  
+    elif player == "scissors":
         if computer == "paper":
             return "Scissors beats paper, You win!"
         else:
